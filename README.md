@@ -1,7 +1,6 @@
 👋 Hi, I'm Al Sabah Arnish
 
 🚀 CSE Student @ BRAC University (SDS)
-📱 Aspiring Flutter Developer
 🔗 Exploring Blockchain, Web3 & Smart Contracts
 💡 Passionate about clean UI design, problem-solving & real-world tech solutions.
 
